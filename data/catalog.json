@@ -22,12 +22,13 @@
       "name": "8-channel line submixer (keys and playback)",
       "category": "console",
       "amps_each": 0.5,
-      "adds_inputs": 6,
+      "line_inputs": 8,
+      "main_mixer_channels_used": 2,
       "phantom_inputs": 0,
       "aux_sends": 0,
       "price_per_day": 35,
       "stock": 3,
-      "notes": "Sums 8 line sources into 2 channels of the main mixer, so it frees 6 inputs."
+      "notes": "Sums 8 line sources into 2 channels of the main mixer, so 4 line sources free 2 inputs and 8 free 6."
     },
     {
       "id": "bass_rig_compact",
