@@ -1,0 +1,18 @@
+:root { --brand: #1e3a8a; --brand-fg: #eff6ff; --accent: #c2410c; }
+.note { margin-top: 4px; }
+.note.inject { color: var(--bad); font-weight: 600; }
+.qty { width: 70px; }
+.formrow { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; margin-top: 12px; }
+.formrow label { display: grid; gap: 4px; }
+#desk { padding-left: 18px; }
+main > section.card, main > .grid { margin-bottom: 18px; }
+/* The write window reuses this stylesheet: give it the page's card look. */
+body > main { max-width: 720px; margin: 0 auto; padding: 0 16px 24px; }
+body > header .brand { display: block; background: var(--brand); color: var(--brand-fg); padding: 14px 18px; font-weight: 800; }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 14px 0; }
+.field { display: grid; gap: 4px; margin: 10px 0; } .field input { width: 100%; }
+.field-error { color: var(--bad); font-weight: 600; margin: 2px 0; }
+fieldset { border: 0; padding: 0; margin: 0; }
+.actions { display: flex; gap: 10px; margin-top: 12px; }
+.actions .secondary { background: #fff; color: var(--fg); border: 1px solid var(--line); }
+#agent-app { --ns-primary: #1e3a8a; --ns-accent: #1e3a8a; }

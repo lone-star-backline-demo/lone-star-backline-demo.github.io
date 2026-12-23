@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "lone_star_backline"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

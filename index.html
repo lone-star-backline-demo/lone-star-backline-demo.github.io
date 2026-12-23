@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lone Star Backline — rental catalog (synthetic demo shop)</title>
+<link rel="agent-manifest" href="agent-manifest.json">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="assistant.css">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brandmark" href="./">Lone Star Backline</a><span class="tag">Backline, monitors and mixers for rent · Austin</span>
+  <span class="pill">Synthetic demo shop</span>
+</div></div>
+<div class="wrap">
+  <h1>Rent gear for your show</h1>
+  <p class="lede">Every listing gives the AC input current at 120 V from the rating plate, so the venue's power can be checked before you pick up.</p>
+  <p id="synthetic" class="synthetic"></p>
+  <section class="card">
+    <div class="formrow"><label>Show date <input id="date" type="date"></label><span id="pickup" class="small muted"></span></div>
+    <form id="reserve">
+      <div class="table-scroll"><table>
+        <thead><tr><th>Item</th><th class="num">AC draw</th><th class="num">Per day</th><th class="num">Free</th><th>Qty</th></tr></thead>
+        <tbody id="items"></tbody>
+      </table></div>
+      <div class="formrow">
+        <label>Your name <input id="name" autocomplete="name" maxlength="80"></label>
+        <label>Email <input id="email" type="email" autocomplete="email" maxlength="120"></label>
+        <button type="submit">Reserve selected gear</button>
+      </div>
+      <p id="form-msg" role="status"></p>
+    </form>
+  </section>
+  <section class="card">
+    <h2>Rental desk: reservations made from this browser</h2>
+    <p class="small muted">Demo shop with no server: reservations stay in this browser for this site, including ones confirmed in our window from StageClear. Names and emails never go back to the site that asked.</p>
+    <ul id="desk"></ul>
+  </section>
+  <section class="card">
+    <h2>What other agent sites can do here</h2>
+    <p class="small">Any site's assistant can read our catalog (<code>get_catalog</code>). Only StageClear can ask for a reservation (<code>reserve_gear</code>), and even then it opens in this shop's own window, where you check the items and price and type your details. The asking site gets back only the reference and what was reserved.</p>
+  </section>
+  <section class="assistant" id="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask Lone Star Backline</h2>
+    <p>Ask what is free on a date, how many amps an item draws, or what to rent for more mixer inputs. Reserve with the form above.</p>
+    <p class="assistant-note">Your messages go to the AI provider you choose in the settings below, with your own key. Tip: a fast model such as Gemini <code>models/gemini-3.5-flash-lite</code> works well.</p>
+    <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+    <div id="agent-app"><div data-ns-slot="header"></div><div class="assistant-panels"><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div></div><div data-ns-slot="settings"></div></div>
+  </section>
+</div>
+<footer class="wrap">
+  <p>Lone Star Backline is a synthetic shop made for the StageClear demo. Stock, prices and power figures are made up. One listing carries a deliberate prompt-injection test, marked ⚠.</p>
+  <p>Agent files: <a href="agent-manifest.json">agent-manifest.json</a> · <a href="lone_star_backline.network.json">lone_star_backline.network.json</a> · <a href="data/catalog.json">data/catalog.json</a> · Used by <a href="https://namduong-dev1809.github.io/stageclear/">StageClear</a>.</p>
+</footer>
+</body>
+</html>

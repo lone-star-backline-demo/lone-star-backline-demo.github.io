@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "lone_star_backline",
+      "front_man": "lone_star_backline_assistant",
+      "aliases": [
+        "lone_star_backline",
+        "lone_star_backline_assistant"
+      ],
+      "url": "lone_star_backline"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
