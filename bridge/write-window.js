@@ -20,7 +20,7 @@ export class WriteWindow {
    * The sites allowed to make this write, as exact origins with the port. Never "*".
    */
   static CALLERS = [
-    "https://namduong-dev1809.github.io",
+    "https://stageclear-demo.github.io",
   ];
 
   /**
