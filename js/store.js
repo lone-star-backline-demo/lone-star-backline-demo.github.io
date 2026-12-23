@@ -39,7 +39,8 @@ export function problem(catalog, req) {
     if (!item) return `We have no item ${line.itemId}.`;
     if (!(Number.isInteger(line.qty) && line.qty >= 1)) return `Quantity for ${item.name} must be a whole number of at least 1.`;
     const free = available(item, req.date);
-    if (line.qty > free) return `Only ${free} of ${item.name} free on ${req.date}.`;
+    const wanted = req.items.filter((l) => l.itemId === line.itemId).reduce((s, l) => s + l.qty, 0);
+    if (wanted > free) return `Only ${free} of ${item.name} free on ${req.date}.`;
   }
   return null;
 }
